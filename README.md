@@ -1,4 +1,6 @@
 # Arduino Traffic Light System
+**Tinkercad Project Link:**  
+[https://www.tinkercad.com/things/k7oAsEKNGou-traffic-light-?sharecode=2ammzeb_xh54ZSSgGJRHC1E3Nh1NB2wzA3tdDO23EgM](https://www.tinkercad.com/things/k7oAsEKNGou-traffic-light-?sharecode=2ammzeb_xh54ZSSgGJRHC1E3Nh1NB2wzA3tdDO23EgM)
 
 This project is a simple, customizable **traffic light simulation**
 built using Arduino.\
